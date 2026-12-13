@@ -1,0 +1,32 @@
+# Outputs, environments and personal runtime data
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+/build/
+/dist/
+/release/
+/spark-staging/
+/assets/spark.png
+*.exe
+*.zip
+*.tar.xz
+*.log*
+*.jsonl
+*.sqlite*
+*.db*
+*.lock
+.env*
+chrome-profile/
+User Data/
+Cookies
+Local State
+Login Data
+*cookie*.json
+storage*.json
+state.json
+*.pem
+*.key
+.vscode/
+.idea/
+Thumbs.db

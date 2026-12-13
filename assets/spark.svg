@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <!-- Deep obsidian-anthracite squircle base -->
+    <linearGradient id="bgGrad" x1="512" y1="56" x2="512" y2="968" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E3031"/>
+      <stop offset="48%" stop-color="#1B1C1D"/>
+      <stop offset="100%" stop-color="#101112"/>
+    </linearGradient>
+
+    <!-- Studio top-edge glass sheen -->
+    <radialGradient id="topSheen" cx="512" cy="110" r="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm radial ember bloom rising from bottom -->
+    <radialGradient id="ambientGlow" cx="508" cy="610" r="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ED0808" stop-opacity="0.46"/>
+      <stop offset="45%" stop-color="#CF0203" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#CC0000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Crisp specular rim -->
+    <linearGradient id="tileRim" x1="512" y1="56" x2="512" y2="968" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFCA00" stop-opacity="0.10"/>
+    </linearGradient>
+
+    <!-- Primary sculpted flame: incandescent gold -> Apple vibrant orange -> luminous coral -->
+    <linearGradient id="flameOuter" x1="540" y1="172" x2="480" y2="852" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFEA88"/>
+      <stop offset="26%" stop-color="#FFCB00"/>
+      <stop offset="66%" stop-color="#EB0D00"/>
+      <stop offset="100%" stop-color="#CC0000"/>
+    </linearGradient>
+
+    <!-- Mid luminous translucent petal -->
+    <linearGradient id="flameMid" x1="510" y1="360" x2="500" y2="816" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5C0" stop-opacity="0.96"/>
+      <stop offset="46%" stop-color="#FFD800" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#E91B00" stop-opacity="0.86"/>
+    </linearGradient>
+
+    <!-- Inner white-hot radiant core -->
+    <linearGradient id="flameCore" x1="502" y1="514" x2="502" y2="796" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#FFECAD" stop-opacity="0.97"/>
+      <stop offset="100%" stop-color="#FFB23F" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <!-- Radiant 4-point spark star -->
+    <linearGradient id="starGrad" x1="734" y1="200" x2="734" y2="378" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="62%" stop-color="#FFE9A3"/>
+      <stop offset="100%" stop-color="#FFAE38"/>
+    </linearGradient>
+
+    <radialGradient id="starGlow" cx="734" cy="288" r="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE699" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFCA00" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="squircleClip">
+      <rect x="56" y="56" width="912" height="912" rx="210" ry="210"/>
+    </clipPath>
+  </defs>
+
+  <!-- Squircle Tile -->
+  <g clip-path="url(#squircleClip)">
+    <rect x="56" y="56" width="912" height="912" rx="210" ry="210" fill="url(#bgGrad)"/>
+    <rect x="56" y="56" width="912" height="912" rx="210" ry="210" fill="url(#topSheen)"/>
+    <rect x="56" y="56" width="912" height="912" rx="210" ry="210" fill="url(#ambientGlow)"/>
+    <circle cx="734" cy="288" r="108" fill="url(#starGlow)"/>
+  </g>
+
+  <!-- Crisp Apple Glass Rim -->
+  <rect x="59" y="59" width="906" height="906" rx="207" ry="207" fill="none" stroke="url(#tileRim)" stroke-width="5.5"/>
+
+  <!-- Outer Sculpted Flame (silky organic S-curve silhouette) -->
+  <path d="
+    M 518 176
+    C 542 268, 636 332, 688 430
+    C 740 528, 742 652, 678 740
+    C 628 808, 558 846, 488 846
+    C 386 846, 300 772, 286 666
+    C 272 562, 316 468, 368 400
+    C 374 448, 392 478, 418 492
+    C 402 384, 438 262, 518 176 Z
+  " fill="url(#flameOuter)"/>
+
+  <!-- Mid Luminous Petal -->
+  <path d="
+    M 516 364
+    C 554 434, 624 492, 632 586
+    C 640 688, 584 786, 492 794
+    C 408 802, 348 734, 354 646
+    C 360 562, 418 502, 464 446
+    C 482 422, 502 394, 516 364 Z
+  " fill="url(#flameMid)"/>
+
+  <!-- Inner White-Hot Core -->
+  <path d="
+    M 502 522
+    C 542 568, 574 622, 566 688
+    C 558 750, 518 784, 474 782
+    C 426 780, 396 736, 406 676
+    C 416 616, 462 568, 502 522 Z
+  " fill="url(#flameCore)"/>
+
+  <!-- Primary 4-Point Sparkle Star -->
+  <path d="
+    M 734 202
+    C 741 262, 760 281, 820 288
+    C 760 295, 741 314, 734 374
+    C 727 314, 708 295, 648 288
+    C 708 281, 727 262, 734 202 Z
+  " fill="url(#starGrad)"/>
+
+  <!-- Subtle Floating Ember Dot -->
+  <circle cx="326" cy="316" r="18" fill="#FFE699" opacity="0.82"/>
+</svg>
